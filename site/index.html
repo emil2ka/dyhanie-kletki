@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru" data-view="cover">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Машина энергии</title>
+<meta name="description" content="Как клетка превращает глюкозу в АТФ. Биология, 10 класс, § 40–46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232c47d4'/%3E%3Cpath d='M18 4L8 18h7l-2 10 11-15h-7z' fill='%23f7bd3e'/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id="c" aria-label="Трёхмерная машина, в которой глюкоза превращается в АТФ"></canvas>
+<svg id="leaders" aria-hidden="true"></svg>
+<div id="tags" aria-hidden="true"></div>
+
+<header class="top">
+  <button class="mark" data-go="cover"><i></i>Машина энергии</button>
+  <nav id="nav" aria-label="Главы"></nav>
+</header>
+
+<section class="cover" id="cover">
+  <p class="kicker">Биология · 10 класс · § 40–46</p>
+  <h1><span>Машина</span><span>энергии</span></h1>
+  <p class="lead">Как клетка превращает кусочек сахара в&nbsp;АТФ — топливо для всего живого</p>
+  <button class="btn primary big" data-act="drop">Бросить глюкозу <b>→</b></button>
+</section>
+
+<section class="panel" id="panel" aria-live="polite"></section>
+<div class="readout" id="readout" aria-live="polite"></div>
+<p class="foot">← → листать · пробел — действие · потяни мышью, чтобы повертеть · F — весь экран</p>
+<div class="loading" id="loading"><span>Запускаем машину…</span></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
